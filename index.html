@@ -19,10 +19,10 @@
 
       <!-- TABS -->
       <div class="tabs">
-        <button class="tab-btn active" onclick="goTo(0)">i. Portada</button>
-        <button class="tab-btn" onclick="goTo(1)">ii. Mensaje</button>
-        <button class="tab-btn" onclick="goTo(2)">iii. Recuerdos</button>
-        <button class="tab-btn" onclick="goTo(3)">iv. Cierre</button>
+        <button class="tab-btn active" onclick="goTo(0)">Trixi</button>
+        <button class="tab-btn" onclick="goTo(1)">Migajera</button>
+        <button class="tab-btn" onclick="goTo(2)">Culona</button>
+        <button class="tab-btn" onclick="goTo(3)">Valiente</button>
       </div>
 
       <!-- ══════════════════════════════════════
@@ -62,12 +62,14 @@
           <!-- Two-col: texto izquierda, rosas derecha -->
           <div class="two-col" style="align-items: center">
             <div class="col-text cover-center" style="text-align: left">
-              <span class="cover-tag">✦ Con todo el cariño del mundo ✦</span>
+              <span class="cover-tag">✦ Con todo el amor del mundo ✦</span>
               <div class="divider" style="margin: 14px 0 10px"><span>✿</span></div>
               <div class="cover-name">Dana Valentina</div>
               <div class="cover-surname">Amaya Duarte</div>
               <div class="divider" style="margin: 14px 0 10px"><span>✦</span></div>
-              <p style="font-family: &quot;Cormorant Garamond&quot;, serif; font-style: italic; font-size: 16px; color: var(--sepia); line-height: 1.8; margin-top: 8px">Hoy celebramos a una de las personas más especiales de este mundo. Esta carta es para ti, con amor eterno.</p>
+              <p style="font-family: &quot;Cormorant Garamond&quot;, serif; font-style: italic; font-size: 16px; color: var(--sepia); line-height: 1.8; margin-top: 8px">Hoy 3 de mayo quiero desear tun feliz cumpleaños, enana, eres una gran persona, una calvita hermosa. Eres esa persona de las cuales no puedo imaginar mi vida sin ella.</p>
+              <br />
+              <p>Gracias a tu mami por hacerte llegar a nuestra familia Campos Duarte Mosquera Arco...</p>
               <p style="font-family: &quot;Cormorant Garamond&quot;, serif; font-size: 13px; letter-spacing: 3px; color: var(--gold); margin-top: 18px">✦ &nbsp; Feliz Cumpleaños &nbsp; ✦</p>
             </div>
             <div class="col-img">
@@ -157,30 +159,28 @@
             </svg>
           </div>
 
-          <h2 class="sec-title">Para ti, mi querida amiga...</h2>
+          <h2 class="sec-title">Para ti, mi amor de la vida...</h2>
 
           <!-- Primera fila: imagen izquierda, texto derecha -->
           <div class="two-col">
             <div class="col-img">
               <div class="photo-frame" id="frame-m1">
-                <div class="photo-placeholder" id="ph-m1">
-                  <svg width="38" height="38" viewBox="0 0 38 38">
-                    <circle cx="19" cy="15" r="6" fill="none" stroke="#7a5130" stroke-width="1.5" />
-                    <rect x="4" y="8" width="30" height="22" rx="3" fill="none" stroke="#7a5130" stroke-width="1.5" />
-                    <circle cx="30" cy="12" r="2" fill="#7a5130" />
-                  </svg>
-                  <span>Agregar foto</span>
-                  <input type="file" accept="image/*" onchange="loadPhoto('ph-m1', 'prev-m1', this)" />
+                <div class="photo-placeholder" id="ph-m1" style="display: none"></div>
+
+                <img class="photo-preview" id="prev-m1" src="./img/Img1.jpeg" style="display: block" />
+
+                <div class="photo-caption">
+                  <input type="text" placeholder="Un recuerdo especial..." id="cap-m1" />
                 </div>
-                <img class="photo-preview" id="prev-m1" alt="" />
-                <div class="photo-caption"><input type="text" placeholder="Un recuerdo especial..." id="cap-m1" /></div>
               </div>
             </div>
             <div class="col-text">
               <span class="section-label">✦ &nbsp; Primer párrafo</span>
               <div class="letter-text">
-                <p class="drop-cap">Hay personas que llegan a la vida como lo hace la luz del amanecer — suave, cálida y capaz de iluminar hasta los rincones más olvidados del alma. Tú, Dana Valentina, eres una de esas personas.</p>
-                <p>Desde el primer momento en que apareciste en mi vida, supiste cómo llenar cada espacio con tu risa, tu ternura y esa manera tan tuya de ver el mundo con ojos llenos de esperanza.</p>
+                <p class="drop-cap">Le podria pedir a chatGPT que me hiciera el favor de redactar un texto lindo y agradable (Sabes que no soy buena son las demostraciones de afecto), pero quiero que sepas el cariño tan inmenso que tengo por ti...</p>
+                <p>No me acuerdo del momento exacto quee apareciste en mi vida, pero si me acuerdo de cada momento en el que pensé en ti y dije <strong>"No quiero se vaya nunca"</strong></p>
+
+                <p>Muchas veces he eschuchando "En la vida no hay amigos", pero no puedo evitar pensar que es porqu e no han tenido el privilegio de tenerte y concerte</p>
               </div>
             </div>
           </div>
@@ -190,25 +190,22 @@
           <!-- Segunda fila: texto izquierda, imagen derecha -->
           <div class="two-col reverse">
             <div class="col-img">
-              <div class="photo-frame right" id="frame-m2">
-                <div class="photo-placeholder" id="ph-m2">
-                  <svg width="38" height="38" viewBox="0 0 38 38">
-                    <circle cx="19" cy="15" r="6" fill="none" stroke="#7a5130" stroke-width="1.5" />
-                    <rect x="4" y="8" width="30" height="22" rx="3" fill="none" stroke="#7a5130" stroke-width="1.5" />
-                    <circle cx="30" cy="12" r="2" fill="#7a5130" />
-                  </svg>
-                  <span>Agregar foto</span>
-                  <input type="file" accept="image/*" onchange="loadPhoto('ph-m2', 'prev-m2', this)" />
+              <div class="photo-frame" id="frame-m1">
+                <div class="photo-placeholder" id="ph-m1" style="display: none"></div>
+
+                <img class="photo-preview" id="prev-m1" src="./img/Img2.jpeg" style="display: block" />
+
+                <div class="photo-caption">
+                  <input type="text" placeholder="Un recuerdo especial..." id="cap-m1" />
                 </div>
-                <img class="photo-preview" id="prev-m2" alt="" />
-                <div class="photo-caption"><input type="text" placeholder="Un recuerdo especial..." id="cap-m2" /></div>
               </div>
             </div>
             <div class="col-text">
-              <span class="section-label">✦ &nbsp; Segundo párrafo</span>
+              <span class="section-label">✦ &nbsp; ¿Solo somos amigas?</span>
               <div class="letter-text">
-                <p>No solo eres mi amiga, eres ese refugio seguro al que siempre quiero volver. Gracias por cada carcajada compartida, por cada secreto guardado con cuidado, y por estar siempre ahí en los momentos de tormenta y en los de calma.</p>
-                <p>Que este nuevo año de vida te traiga todo lo que mereces: amor sin medida, sueños cumplidos y aventuras hermosas. Que florezca cada semilla que has sembrado con tanto cariño.</p>
+                <p>De finitivamente no te considero solo mi amiga, eres lo mas cercano a una hermana con un poco de retraso mental.</p>
+
+                <p>Cada vez que me preguntan por ti no puedo evitar pensar en cosas positivas, eres una persona inmensurablemente valiosa (anque aveces se te olvide). No se si eres conseciente de todo el amor que te rodea y a la gran cantidad de personas que les importas cada día, incluyendome.</p>
               </div>
               <div class="firma">Con amor eterno ✦</div>
             </div>
@@ -261,18 +258,14 @@
           <!-- Fila: foto grande + texto -->
           <div class="two-col" style="margin-bottom: 28px">
             <div class="col-img" style="flex: 0 0 240px">
-              <div class="photo-frame" id="frame-r1">
-                <div class="photo-placeholder" id="ph-r1">
-                  <svg width="38" height="38" viewBox="0 0 38 38">
-                    <circle cx="19" cy="15" r="6" fill="none" stroke="#7a5130" stroke-width="1.5" />
-                    <rect x="4" y="8" width="30" height="22" rx="3" fill="none" stroke="#7a5130" stroke-width="1.5" />
-                    <circle cx="30" cy="12" r="2" fill="#7a5130" />
-                  </svg>
-                  <span>Foto principal</span>
-                  <input type="file" accept="image/*" onchange="loadPhoto('ph-r1', 'prev-r1', this)" />
+              <div class="photo-frame" id="frame-m1">
+                <div class="photo-placeholder" id="ph-m1" style="display: none"></div>
+
+                <img class="photo-preview" id="prev-m1" src="./img/Img3.jpeg" style="display: block" />
+
+                <div class="photo-caption">
+                  <input type="text" placeholder="Un recuerdo especial..." id="cap-m1" />
                 </div>
-                <img class="photo-preview" id="prev-r1" alt="" />
-                <div class="photo-caption"><input type="text" placeholder="El mejor momento..." id="cap-r1" /></div>
               </div>
             </div>
             <div class="col-text">
@@ -280,7 +273,9 @@
               <div class="letter-text">
                 <p>Cada fotografía guarda una historia que solo nosotras conocemos. Momentos robados al tiempo, instantes que se convirtieron en tesoros.</p>
                 <p>Aquí, en estas páginas, viven algunos de los recuerdos más queridos. Cada imagen es una promesa de que lo mejor está aún por vivirse.</p>
-                <p style="margin-bottom: 0">Gracias por cada uno de estos momentos, Dana. Son los que hacen que la vida valga la pena ser vivida.</p>
+                <p style="margin-bottom: 0">Gracias por cada uno de estos momentos, niña de mi corazon. Son los que hacen que la vida valga la pena ser vivida y más si es contigo como amiga.</p>
+
+                <p>Bueno ya, mucho amor...💜</p>
               </div>
             </div>
           </div>
@@ -290,40 +285,37 @@
           <!-- Tres fotos en cuadrícula -->
           <div class="photo-grid-3">
             <div class="photo-frame" id="frame-r2">
-              <div class="photo-placeholder" id="ph-r2">
-                <svg width="30" height="30" viewBox="0 0 38 38">
-                  <circle cx="19" cy="15" r="6" fill="none" stroke="#7a5130" stroke-width="1.5" />
-                  <rect x="4" y="8" width="30" height="22" rx="3" fill="none" stroke="#7a5130" stroke-width="1.5" />
-                </svg>
-                <span>Foto 2</span>
-                <input type="file" accept="image/*" onchange="loadPhoto('ph-r2', 'prev-r2', this)" />
+              <div class="photo-frame" id="frame-m1">
+                <div class="photo-placeholder" id="ph-m1" style="display: none"></div>
+
+                <img class="photo-preview" id="prev-m1" src="./img/Img4.jpeg" style="display: block" />
+
+                <div class="photo-caption">
+                  <input type="text" placeholder="Un recuerdo especial..." id="cap-m1" />
+                </div>
               </div>
-              <img class="photo-preview" id="prev-r2" alt="" />
-              <div class="photo-caption"><input type="text" placeholder="Recuerdo..." id="cap-r2" /></div>
             </div>
             <div class="photo-frame" id="frame-r3">
-              <div class="photo-placeholder" id="ph-r3">
-                <svg width="30" height="30" viewBox="0 0 38 38">
-                  <circle cx="19" cy="15" r="6" fill="none" stroke="#7a5130" stroke-width="1.5" />
-                  <rect x="4" y="8" width="30" height="22" rx="3" fill="none" stroke="#7a5130" stroke-width="1.5" />
-                </svg>
-                <span>Foto 3</span>
-                <input type="file" accept="image/*" onchange="loadPhoto('ph-r3', 'prev-r3', this)" />
+              <div class="photo-frame" id="frame-m1">
+                <div class="photo-placeholder" id="ph-m1" style="display: none"></div>
+
+                <img class="photo-preview" id="prev-m1" src="./img/Img5.jpeg" style="display: block" />
+
+                <div class="photo-caption">
+                  <input type="text" placeholder="Un recuerdo especial..." id="cap-m1" />
+                </div>
               </div>
-              <img class="photo-preview" id="prev-r3" alt="" />
-              <div class="photo-caption"><input type="text" placeholder="Recuerdo..." id="cap-r3" /></div>
             </div>
             <div class="photo-frame" id="frame-r4">
-              <div class="photo-placeholder" id="ph-r4">
-                <svg width="30" height="30" viewBox="0 0 38 38">
-                  <circle cx="19" cy="15" r="6" fill="none" stroke="#7a5130" stroke-width="1.5" />
-                  <rect x="4" y="8" width="30" height="22" rx="3" fill="none" stroke="#7a5130" stroke-width="1.5" />
-                </svg>
-                <span>Foto 4</span>
-                <input type="file" accept="image/*" onchange="loadPhoto('ph-r4', 'prev-r4', this)" />
+              <div class="photo-frame" id="frame-m1">
+                <div class="photo-placeholder" id="ph-m1" style="display: none"></div>
+
+                <img class="photo-preview" id="prev-m1" src="./img/Img6.jpeg" style="display: block" />
+
+                <div class="photo-caption">
+                  <input type="text" placeholder="Un recuerdo especial..." id="cap-m1" />
+                </div>
               </div>
-              <img class="photo-preview" id="prev-r4" alt="" />
-              <div class="photo-caption"><input type="text" placeholder="Recuerdo..." id="cap-r4" /></div>
             </div>
           </div>
 
