@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Feliz Cumpleaños — Dana Valentina Amaya Duarte</title>
+    <link rel="stylesheet" href="index.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Great+Vibes&display=swap" rel="stylesheet" />
+  </head>
+
+  <body>
+    <div class="book">
+      <!-- TITLE -->
+      <div class="book-title">
+        <h1>Dana Valentina</h1>
+        <div class="ornament-line"><span style="color: var(--gold); font-size: 16px">✦</span></div>
+        <p>✦ &nbsp; Feliz Cumpleaños &nbsp; ✦</p>
+      </div>
+
+      <!-- TABS -->
+      <div class="tabs">
+        <button class="tab-btn active" onclick="goTo(0)">i. Portada</button>
+        <button class="tab-btn" onclick="goTo(1)">ii. Mensaje</button>
+        <button class="tab-btn" onclick="goTo(2)">iii. Recuerdos</button>
+        <button class="tab-btn" onclick="goTo(3)">iv. Cierre</button>
+      </div>
+
+      <!-- ══════════════════════════════════════
+       PÁGINA 1 — PORTADA
+  ══════════════════════════════════════ -->
+      <div class="page active" id="p0">
+        <div class="parchment">
+          <div class="corner tl">
+            <svg class="c-svg" viewBox="0 0 44 44">
+              <path d="M2 42 Q2 2 42 2" />
+              <circle cx="2" cy="42" r="2.5" />
+              <circle cx="42" cy="2" r="2.5" />
+            </svg>
+          </div>
+          <div class="corner tr">
+            <svg class="c-svg" viewBox="0 0 44 44">
+              <path d="M2 42 Q2 2 42 2" />
+              <circle cx="2" cy="42" r="2.5" />
+              <circle cx="42" cy="2" r="2.5" />
+            </svg>
+          </div>
+          <div class="corner bl">
+            <svg class="c-svg" viewBox="0 0 44 44">
+              <path d="M2 42 Q2 2 42 2" />
+              <circle cx="2" cy="42" r="2.5" />
+              <circle cx="42" cy="2" r="2.5" />
+            </svg>
+          </div>
+          <div class="corner br">
+            <svg class="c-svg" viewBox="0 0 44 44">
+              <path d="M2 42 Q2 2 42 2" />
+              <circle cx="2" cy="42" r="2.5" />
+              <circle cx="42" cy="2" r="2.5" />
+            </svg>
+          </div>
+
+          <!-- Two-col: texto izquierda, rosas derecha -->
+          <div class="two-col" style="align-items: center">
+            <div class="col-text cover-center" style="text-align: left">
+              <span class="cover-tag">✦ Con todo el cariño del mundo ✦</span>
+              <div class="divider" style="margin: 14px 0 10px"><span>✿</span></div>
+              <div class="cover-name">Dana Valentina</div>
+              <div class="cover-surname">Amaya Duarte</div>
+              <div class="divider" style="margin: 14px 0 10px"><span>✦</span></div>
+              <p style="font-family: &quot;Cormorant Garamond&quot;, serif; font-style: italic; font-size: 16px; color: var(--sepia); line-height: 1.8; margin-top: 8px">Hoy celebramos a una de las personas más especiales de este mundo. Esta carta es para ti, con amor eterno.</p>
+              <p style="font-family: &quot;Cormorant Garamond&quot;, serif; font-size: 13px; letter-spacing: 3px; color: var(--gold); margin-top: 18px">✦ &nbsp; Feliz Cumpleaños &nbsp; ✦</p>
+            </div>
+            <div class="col-img">
+              <!-- Animated roses SVG -->
+              <svg width="200" height="280" viewBox="0 0 200 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- Rose 1 (left) -->
+                <g class="rose-anim" style="transform-origin: 85px 270px">
+                  <line x1="85" y1="270" x2="85" y2="110" stroke="#4a6e35" stroke-width="2.2" />
+                  <path d="M85 200 Q65 192 68 175 Q74 182 85 185 Q96 182 102 175 Q105 192 85 200Z" fill="#5e8c46" />
+                  <path d="M80 130 Q62 118 66 100 Q72 110 78 116 Q82 122 80 130Z" fill="#6fa055" />
+                  <ellipse cx="85" cy="100" rx="16" ry="12" fill="#cc5575" opacity=".92" />
+                  <ellipse cx="79" cy="93" rx="10" ry="8.5" fill="#b83558" />
+                  <ellipse cx="91" cy="93" rx="10" ry="8.5" fill="#d96882" />
+                  <ellipse cx="85" cy="88" rx="9" ry="7.5" fill="#e07898" />
+                  <ellipse cx="85" cy="96" rx="7" ry="6" fill="#b04565" />
+                  <ellipse cx="85" cy="93" rx="4.5" ry="3.5" fill="#8c2a45" />
+                </g>
+                <!-- Rose 2 (center) -->
+                <g class="rose-anim" style="transform-origin: 105px 270px; animation-delay: 1.4s">
+                  <line x1="105" y1="270" x2="105" y2="80" stroke="#4a6e35" stroke-width="2.2" />
+                  <path d="M105 190 Q83 182 86 163 Q93 171 105 174 Q117 171 124 163 Q127 182 105 190Z" fill="#5e8c46" />
+                  <ellipse cx="105" cy="70" rx="18" ry="14" fill="#d46080" opacity=".92" />
+                  <ellipse cx="97" cy="63" rx="11" ry="9" fill="#ba3f60" />
+                  <ellipse cx="113" cy="63" rx="11" ry="9" fill="#df7090" />
+                  <ellipse cx="105" cy="57" rx="10" ry="8" fill="#e88098" />
+                  <ellipse cx="105" cy="67" rx="8" ry="6.5" fill="#b84870" />
+                  <ellipse cx="105" cy="63" rx="5" ry="4" fill="#923050" />
+                </g>
+                <!-- Rose 3 (right) -->
+                <g class="rose-anim" style="transform-origin: 125px 270px; animation-delay: 0.7s">
+                  <line x1="125" y1="270" x2="125" y2="115" stroke="#4a6e35" stroke-width="2.2" />
+                  <path d="M125 205 Q105 197 108 180 Q114 187 125 190 Q136 187 142 180 Q145 197 125 205Z" fill="#5e8c46" />
+                  <path d="M120 138 Q102 126 106 108 Q112 118 118 124 Q122 130 120 138Z" fill="#6fa055" />
+                  <ellipse cx="125" cy="105" rx="16" ry="12" fill="#c85578" opacity=".92" />
+                  <ellipse cx="119" cy="98" rx="10" ry="8" fill="#b03558" />
+                  <ellipse cx="131" cy="98" rx="10" ry="8" fill="#d46585" />
+                  <ellipse cx="125" cy="93" rx="9" ry="7" fill="#df7595" />
+                  <ellipse cx="125" cy="101" rx="7" ry="5.5" fill="#ae4068" />
+                  <ellipse cx="125" cy="98" rx="4" ry="3" fill="#8a2848" />
+                </g>
+                <!-- Small leaves -->
+                <ellipse cx="76" cy="148" rx="10" ry="5" fill="#5a8040" opacity=".7" transform="rotate(-30 76 148)" />
+                <ellipse cx="134" cy="158" rx="10" ry="5" fill="#5a8040" opacity=".7" transform="rotate(25 134 158)" />
+              </svg>
+            </div>
+          </div>
+
+          <div class="page-nav">
+            <button class="nav-btn ghost">←</button>
+            <span class="page-num">i</span>
+            <button class="nav-btn" onclick="goTo(1)">Mensaje →</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ══════════════════════════════════════
+       PÁGINA 2 — MENSAJE
+  ══════════════════════════════════════ -->
+      <div class="page" id="p1">
+        <div class="parchment">
+          <div class="corner tl">
+            <svg class="c-svg" viewBox="0 0 44 44">
+              <path d="M2 42 Q2 2 42 2" />
+              <circle cx="2" cy="42" r="2.5" />
+              <circle cx="42" cy="2" r="2.5" />
+            </svg>
+          </div>
+          <div class="corner tr">
+            <svg class="c-svg" viewBox="0 0 44 44">
+              <path d="M2 42 Q2 2 42 2" />
+              <circle cx="2" cy="42" r="2.5" />
+              <circle cx="42" cy="2" r="2.5" />
+            </svg>
+          </div>
+          <div class="corner bl">
+            <svg class="c-svg" viewBox="0 0 44 44">
+              <path d="M2 42 Q2 2 42 2" />
+              <circle cx="2" cy="42" r="2.5" />
+              <circle cx="42" cy="2" r="2.5" />
+            </svg>
+          </div>
+          <div class="corner br">
+            <svg class="c-svg" viewBox="0 0 44 44">
+              <path d="M2 42 Q2 2 42 2" />
+              <circle cx="2" cy="42" r="2.5" />
+              <circle cx="42" cy="2" r="2.5" />
+            </svg>
+          </div>
+
+          <h2 class="sec-title">Para ti, mi querida amiga...</h2>
+
+          <!-- Primera fila: imagen izquierda, texto derecha -->
+          <div class="two-col">
+            <div class="col-img">
+              <div class="photo-frame" id="frame-m1">
+                <div class="photo-placeholder" id="ph-m1">
+                  <svg width="38" height="38" viewBox="0 0 38 38">
+                    <circle cx="19" cy="15" r="6" fill="none" stroke="#7a5130" stroke-width="1.5" />
+                    <rect x="4" y="8" width="30" height="22" rx="3" fill="none" stroke="#7a5130" stroke-width="1.5" />
+                    <circle cx="30" cy="12" r="2" fill="#7a5130" />
+                  </svg>
+                  <span>Agregar foto</span>
+                  <input type="file" accept="image/*" onchange="loadPhoto('ph-m1', 'prev-m1', this)" />
+                </div>
+                <img class="photo-preview" id="prev-m1" alt="" />
+                <div class="photo-caption"><input type="text" placeholder="Un recuerdo especial..." id="cap-m1" /></div>
+              </div>
+            </div>
+            <div class="col-text">
+              <span class="section-label">✦ &nbsp; Primer párrafo</span>
+              <div class="letter-text">
+                <p class="drop-cap">Hay personas que llegan a la vida como lo hace la luz del amanecer — suave, cálida y capaz de iluminar hasta los rincones más olvidados del alma. Tú, Dana Valentina, eres una de esas personas.</p>
+                <p>Desde el primer momento en que apareciste en mi vida, supiste cómo llenar cada espacio con tu risa, tu ternura y esa manera tan tuya de ver el mundo con ojos llenos de esperanza.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="divider"><span>✿</span></div>
+
+          <!-- Segunda fila: texto izquierda, imagen derecha -->
+          <div class="two-col reverse">
+            <div class="col-img">
+              <div class="photo-frame right" id="frame-m2">
+                <div class="photo-placeholder" id="ph-m2">
+                  <svg width="38" height="38" viewBox="0 0 38 38">
+                    <circle cx="19" cy="15" r="6" fill="none" stroke="#7a5130" stroke-width="1.5" />
+                    <rect x="4" y="8" width="30" height="22" rx="3" fill="none" stroke="#7a5130" stroke-width="1.5" />
+                    <circle cx="30" cy="12" r="2" fill="#7a5130" />
+                  </svg>
+                  <span>Agregar foto</span>
+                  <input type="file" accept="image/*" onchange="loadPhoto('ph-m2', 'prev-m2', this)" />
+                </div>
+                <img class="photo-preview" id="prev-m2" alt="" />
+                <div class="photo-caption"><input type="text" placeholder="Un recuerdo especial..." id="cap-m2" /></div>
+              </div>
+            </div>
+            <div class="col-text">
+              <span class="section-label">✦ &nbsp; Segundo párrafo</span>
+              <div class="letter-text">
+                <p>No solo eres mi amiga, eres ese refugio seguro al que siempre quiero volver. Gracias por cada carcajada compartida, por cada secreto guardado con cuidado, y por estar siempre ahí en los momentos de tormenta y en los de calma.</p>
+                <p>Que este nuevo año de vida te traiga todo lo que mereces: amor sin medida, sueños cumplidos y aventuras hermosas. Que florezca cada semilla que has sembrado con tanto cariño.</p>
+              </div>
+              <div class="firma">Con amor eterno ✦</div>
+            </div>
+          </div>
+
+          <div class="page-nav">
+            <button class="nav-btn" onclick="goTo(0)">← Portada</button>
+            <span class="page-num">ii</span>
+            <button class="nav-btn" onclick="goTo(2)">Recuerdos →</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ══════════════════════════════════════
+       PÁGINA 3 — RECUERDOS (FOTOS)
+  ══════════════════════════════════════ -->
+      <div class="page" id="p2">
+        <div class="parchment">
+          <div class="corner tl">
+            <svg class="c-svg" viewBox="0 0 44 44">
+              <path d="M2 42 Q2 2 42 2" />
+              <circle cx="2" cy="42" r="2.5" />
+              <circle cx="42" cy="2" r="2.5" />
+            </svg>
+          </div>
+          <div class="corner tr">
+            <svg class="c-svg" viewBox="0 0 44 44">
+              <path d="M2 42 Q2 2 42 2" />
+              <circle cx="2" cy="42" r="2.5" />
+              <circle cx="42" cy="2" r="2.5" />
+            </svg>
+          </div>
+          <div class="corner bl">
+            <svg class="c-svg" viewBox="0 0 44 44">
+              <path d="M2 42 Q2 2 42 2" />
+              <circle cx="2" cy="42" r="2.5" />
+              <circle cx="42" cy="2" r="2.5" />
+            </svg>
+          </div>
+          <div class="corner br">
+            <svg class="c-svg" viewBox="0 0 44 44">
+              <path d="M2 42 Q2 2 42 2" />
+              <circle cx="2" cy="42" r="2.5" />
+              <circle cx="42" cy="2" r="2.5" />
+            </svg>
+          </div>
+
+          <h2 class="sec-title">Nuestros momentos</h2>
+
+          <!-- Fila: foto grande + texto -->
+          <div class="two-col" style="margin-bottom: 28px">
+            <div class="col-img" style="flex: 0 0 240px">
+              <div class="photo-frame" id="frame-r1">
+                <div class="photo-placeholder" id="ph-r1">
+                  <svg width="38" height="38" viewBox="0 0 38 38">
+                    <circle cx="19" cy="15" r="6" fill="none" stroke="#7a5130" stroke-width="1.5" />
+                    <rect x="4" y="8" width="30" height="22" rx="3" fill="none" stroke="#7a5130" stroke-width="1.5" />
+                    <circle cx="30" cy="12" r="2" fill="#7a5130" />
+                  </svg>
+                  <span>Foto principal</span>
+                  <input type="file" accept="image/*" onchange="loadPhoto('ph-r1', 'prev-r1', this)" />
+                </div>
+                <img class="photo-preview" id="prev-r1" alt="" />
+                <div class="photo-caption"><input type="text" placeholder="El mejor momento..." id="cap-r1" /></div>
+              </div>
+            </div>
+            <div class="col-text">
+              <span class="section-label">✦ &nbsp; Nuestros recuerdos</span>
+              <div class="letter-text">
+                <p>Cada fotografía guarda una historia que solo nosotras conocemos. Momentos robados al tiempo, instantes que se convirtieron en tesoros.</p>
+                <p>Aquí, en estas páginas, viven algunos de los recuerdos más queridos. Cada imagen es una promesa de que lo mejor está aún por vivirse.</p>
+                <p style="margin-bottom: 0">Gracias por cada uno de estos momentos, Dana. Son los que hacen que la vida valga la pena ser vivida.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="divider"><span>✿</span></div>
+
+          <!-- Tres fotos en cuadrícula -->
+          <div class="photo-grid-3">
+            <div class="photo-frame" id="frame-r2">
+              <div class="photo-placeholder" id="ph-r2">
+                <svg width="30" height="30" viewBox="0 0 38 38">
+                  <circle cx="19" cy="15" r="6" fill="none" stroke="#7a5130" stroke-width="1.5" />
+                  <rect x="4" y="8" width="30" height="22" rx="3" fill="none" stroke="#7a5130" stroke-width="1.5" />
+                </svg>
+                <span>Foto 2</span>
+                <input type="file" accept="image/*" onchange="loadPhoto('ph-r2', 'prev-r2', this)" />
+              </div>
+              <img class="photo-preview" id="prev-r2" alt="" />
+              <div class="photo-caption"><input type="text" placeholder="Recuerdo..." id="cap-r2" /></div>
+            </div>
+            <div class="photo-frame" id="frame-r3">
+              <div class="photo-placeholder" id="ph-r3">
+                <svg width="30" height="30" viewBox="0 0 38 38">
+                  <circle cx="19" cy="15" r="6" fill="none" stroke="#7a5130" stroke-width="1.5" />
+                  <rect x="4" y="8" width="30" height="22" rx="3" fill="none" stroke="#7a5130" stroke-width="1.5" />
+                </svg>
+                <span>Foto 3</span>
+                <input type="file" accept="image/*" onchange="loadPhoto('ph-r3', 'prev-r3', this)" />
+              </div>
+              <img class="photo-preview" id="prev-r3" alt="" />
+              <div class="photo-caption"><input type="text" placeholder="Recuerdo..." id="cap-r3" /></div>
+            </div>
+            <div class="photo-frame" id="frame-r4">
+              <div class="photo-placeholder" id="ph-r4">
+                <svg width="30" height="30" viewBox="0 0 38 38">
+                  <circle cx="19" cy="15" r="6" fill="none" stroke="#7a5130" stroke-width="1.5" />
+                  <rect x="4" y="8" width="30" height="22" rx="3" fill="none" stroke="#7a5130" stroke-width="1.5" />
+                </svg>
+                <span>Foto 4</span>
+                <input type="file" accept="image/*" onchange="loadPhoto('ph-r4', 'prev-r4', this)" />
+              </div>
+              <img class="photo-preview" id="prev-r4" alt="" />
+              <div class="photo-caption"><input type="text" placeholder="Recuerdo..." id="cap-r4" /></div>
+            </div>
+          </div>
+
+          <div class="page-nav">
+            <button class="nav-btn" onclick="goTo(1)">← Mensaje</button>
+            <span class="page-num">iii</span>
+            <button class="nav-btn" onclick="goTo(3)">Cierre →</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ══════════════════════════════════════
+       PÁGINA 4 — CIERRE
+  ══════════════════════════════════════ -->
+      <div class="page" id="p3">
+        <div class="parchment">
+          <div class="corner tl">
+            <svg class="c-svg" viewBox="0 0 44 44">
+              <path d="M2 42 Q2 2 42 2" />
+              <circle cx="2" cy="42" r="2.5" />
+              <circle cx="42" cy="2" r="2.5" />
+            </svg>
+          </div>
+          <div class="corner tr">
+            <svg class="c-svg" viewBox="0 0 44 44">
+              <path d="M2 42 Q2 2 42 2" />
+              <circle cx="2" cy="42" r="2.5" />
+              <circle cx="42" cy="2" r="2.5" />
+            </svg>
+          </div>
+          <div class="corner bl">
+            <svg class="c-svg" viewBox="0 0 44 44">
+              <path d="M2 42 Q2 2 42 2" />
+              <circle cx="2" cy="42" r="2.5" />
+              <circle cx="42" cy="2" r="2.5" />
+            </svg>
+          </div>
+          <div class="corner br">
+            <svg class="c-svg" viewBox="0 0 44 44">
+              <path d="M2 42 Q2 2 42 2" />
+              <circle cx="2" cy="42" r="2.5" />
+              <circle cx="42" cy="2" r="2.5" />
+            </svg>
+          </div>
+
+          <!-- Cierre: two-col con texto y rosas finales -->
+          <div class="two-col" style="align-items: center; margin-bottom: 0">
+            <div class="col-text cierre-center" style="text-align: center">
+              <div class="confetti-zone" id="confettiZone"></div>
+              <div class="cierre-wish">¡Feliz Cumpleaños!</div>
+              <p style="font-family: &quot;Great Vibes&quot;, cursive; font-size: 30px; color: var(--sepia); margin-bottom: 14px">Dana Valentina Amaya Duarte</p>
+              <div class="divider"><span>✿</span></div>
+              <p class="cierre-sub">Que cada uno de tus sueños encuentre su camino hacia la realidad, que la vida te sorprenda con momentos hermosos y que siempre tengas flores en el corazón.</p>
+              <div class="hearts"><span class="heart">♥</span><span class="heart">♥</span><span class="heart">♥</span><span class="heart">♥</span><span class="heart">♥</span></div>
+              <button class="confetti-btn" onclick="launchConfetti()">✦ Celebrar ✦</button>
+            </div>
+            <div class="col-img" style="text-align: center">
+              <!-- Wax seal + final roses -->
+              <svg width="180" height="260" viewBox="0 0 180 260" fill="none">
+                <!-- roses pair -->
+                <g style="transform-origin: 70px 240px" class="rose-anim">
+                  <line x1="70" y1="240" x2="70" y2="100" stroke="#4a6e35" stroke-width="2" />
+                  <path d="M70 170 Q52 163 55 148 Q60 155 70 158 Q80 155 85 148 Q88 163 70 170Z" fill="#5e8c46" />
+                  <ellipse cx="70" cy="90" rx="14" ry="10" fill="#cc5575" opacity=".92" />
+                  <ellipse cx="65" cy="84" rx="9" ry="7" fill="#b83558" />
+                  <ellipse cx="75" cy="84" rx="9" ry="7" fill="#d86882" />
+                  <ellipse cx="70" cy="80" rx="8" ry="6" fill="#e07898" />
+                  <ellipse cx="70" cy="87" rx="6" ry="5" fill="#b04565" />
+                  <ellipse cx="70" cy="84" rx="3.5" ry="3" fill="#8c2a45" />
+                </g>
+                <g style="transform-origin: 110px 240px; animation-delay: 2s" class="rose-anim">
+                  <line x1="110" y1="240" x2="110" y2="80" stroke="#4a6e35" stroke-width="2" />
+                  <path d="M110 158 Q90 151 93 136 Q99 143 110 146 Q121 143 127 136 Q130 151 110 158Z" fill="#5e8c46" />
+                  <ellipse cx="110" cy="70" rx="15" ry="11" fill="#d46080" opacity=".92" />
+                  <ellipse cx="104" cy="63" rx="9.5" ry="7.5" fill="#ba3f60" />
+                  <ellipse cx="116" cy="63" rx="9.5" ry="7.5" fill="#df7090" />
+                  <ellipse cx="110" cy="58" rx="8.5" ry="6.5" fill="#e88098" />
+                  <ellipse cx="110" cy="67" rx="6.5" ry="5.5" fill="#b84870" />
+                  <ellipse cx="110" cy="63" rx="4" ry="3.2" fill="#923050" />
+                </g>
+                <!-- wax seal -->
+                <circle cx="90" cy="210" r="28" fill="#8a3a52" opacity=".9" />
+                <circle cx="90" cy="210" r="24" fill="none" stroke="#f5ede0" stroke-width="0.8" opacity=".4" />
+                <text x="90" y="205" text-anchor="middle" font-family="'Great Vibes',cursive" font-size="9" fill="#f5ede0" opacity=".9">Dana</text>
+                <text x="90" y="218" text-anchor="middle" font-family="'Great Vibes',cursive" font-size="9" fill="#f5ede0" opacity=".9">Valentina</text>
+              </svg>
+            </div>
+          </div>
+
+          <div class="page-nav">
+            <button class="nav-btn" onclick="goTo(2)">← Recuerdos</button>
+            <span class="page-num">iv</span>
+            <button class="nav-btn" onclick="goTo(0)">Inicio →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- /book -->
+
+    <script src="index.js"></script>
+  </body>
+</html>
